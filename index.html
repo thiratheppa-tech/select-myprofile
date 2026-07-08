@@ -16,20 +16,38 @@
 <body>
   <main class="card">
     <img class="card__avatar" src="https://avatars.githubusercontent.com/u/9919?v=4" alt="รูปโปรไฟล์">
-    <h1 class="card__name">ธีรเทพ พันธ์ประดับ</h1>
-    <p class="card__title">นักศึกษาวิศวกรรมคอมพิวเตอร์</p>
-    <p class="card__bio">กำลังเรียนรู้ Full-stack Development และ DevOps</p>
- 
-    <ul class="card__links">
-      <li><a href="https://github.com/thiratheppa-tech">GitHub</a></li>
-      <li><a href="mailto:thirathep.pa@ksu.ac.th">Email</a></li>
-    </ul>
- 
-    <button id="theme-toggle" class="card__button">🌙 โหมดกลางคืน</button>
-    <p class="card__bio">ทดสอบวิชาข้อพิเศษซอฟต์แวร์</p>
- 
- 
-    <footer id="card-footer" class="card__footer"></footer>
+
+<h1 id="name" class="card__name">ธีรเทพ พันธ์ประดับ</h1>
+
+<p class="card__title">นักศึกษาวิศวกรรมคอมพิวเตอร์</p>
+
+<p class="card__bio">กำลังเรียนรู้ Full-stack Development และ DevOps</p>
+
+<ul class="card__links">
+  <li><a href="https://github.com/thiratheppa-tech">GitHub</a></li>
+  <li><a href="mailto:thirathep.pa@ksu.ac.th">Email</a></li>
+</ul>
+
+<button id="theme-toggle" class="card__button">
+  🌙 โหมดกลางคืน
+</button>
+
+<p class="card__bio">ทดสอบวิชาหัวข้อพิเศษซอฟต์แวร์</p>
+
+<div class="textbox">
+  <label for="nameInput">ลองพิมพ์ชื่อของคุณ</label>
+  <textarea
+    id="nameInput"
+    rows="4"
+    placeholder="พิมพ์ชื่อที่นี่..."
+  ></textarea>
+</div>
+
+<button id="show-time" class="card__button02">
+  ขณะนี้เวลา
+</button>
+
+<footer id="card-footer" class="card__footer"></footer>
   </main>
  
   <!-- JS ภายนอก: วางท้าย body เสมอ -->
