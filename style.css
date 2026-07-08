@@ -1,17 +1,17 @@
 /* ===== ตัวแปรสี (CSS Custom Properties) ===== */
 :root {
-  --bg: #f4f6fb;
-  --card-bg: #ffffff;
-  --text: #1f2933;
-  --accent: #2563eb;
+  --bg: #14171d;
+  --card-bg: #1a1212;
+  --text: #b9bdc2;
+  --accent: #09bb8e;
 }
  
 /* ธีมมืด: สลับด้วยการเติม class ที่ <body> ผ่าน JS */
 body.dark {
-  --bg: #0f172a;
-  --card-bg: #1e293b;
-  --text: #e2e8f0;
-  --accent: #60a5fa;
+  --bg: #b5bac5;
+  --card-bg: #dadfe7;
+  --text: #040c18;
+  --accent: #1ecc58;
 }
  
 /* ===== Layout ===== */
@@ -36,7 +36,7 @@ body {
   width: min(420px, 90vw);
   padding: 2.5rem 2rem;
   border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 10px 30px rgba(12, 154, 211, 0.993);
   text-align: center;
   transition: background-color 0.3s;
 }
